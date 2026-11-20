@@ -1,4 +1,4 @@
-# hexvale-labs
+# Kogical
 
 **This isn't a real organization.** It's just a place to dump experimental, AI-generated projects.
 
