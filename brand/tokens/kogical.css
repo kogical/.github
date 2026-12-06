@@ -1,0 +1,23 @@
+/* Kogical brand tokens. Source: src/styles/global.css (oklab is canonical, hex is the sRGB equivalent). */
+:root {
+  /* Surfaces */
+  --color-canvas:      oklab(0.04 0.001 -0.004);        /* #000000 (theme-color #010102) */
+  --color-surface:     oklab(0.1624 -0.0024 -0.0095);   /* #0b0e12 */
+  --color-well:        oklab(0.1265 -0.0031 -0.0062);   /* #050709 */
+  --color-line:        oklab(0.2407 -0.0049 -0.0153);   /* #1a2027 */
+  --color-line-strong: oklab(0.3734 -0.0098 -0.0278);   /* #354250 */
+
+  /* Ink */
+  --color-ink:         oklab(0.959 -0.003 -0.0051);     /* #eef2f5 */
+  --color-ink-soft:    oklab(0.7451 -0.0085 -0.0234);   /* #a1aebc */
+  --color-ink-muted:   oklab(0.6364 -0.0108 -0.0297);   /* #7d8d9e */
+
+  /* Accents (mechanism only: cog dial, gear diagram, focus ring) */
+  --color-cobalt:      oklab(0.6902 -0.0338 -0.1453);   /* #5b9cf6 */
+  --color-detent:      oklab(0.7845 -0.1325 -0.0044);   /* #2dd4bf */
+
+  /* Type */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-sans: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}

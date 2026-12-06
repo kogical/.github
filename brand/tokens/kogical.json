@@ -1,0 +1,20 @@
+{
+  "color": {
+    "canvas":      { "oklab": "oklab(0.04 0.001 -0.004)",       "hex": "#000000" },
+    "surface":     { "oklab": "oklab(0.1624 -0.0024 -0.0095)",  "hex": "#0b0e12" },
+    "well":        { "oklab": "oklab(0.1265 -0.0031 -0.0062)",  "hex": "#050709" },
+    "line":        { "oklab": "oklab(0.2407 -0.0049 -0.0153)",  "hex": "#1a2027" },
+    "line-strong": { "oklab": "oklab(0.3734 -0.0098 -0.0278)",  "hex": "#354250" },
+    "ink":         { "oklab": "oklab(0.959 -0.003 -0.0051)",    "hex": "#eef2f5" },
+    "ink-soft":    { "oklab": "oklab(0.7451 -0.0085 -0.0234)",  "hex": "#a1aebc" },
+    "ink-muted":   { "oklab": "oklab(0.6364 -0.0108 -0.0297)",  "hex": "#7d8d9e" },
+    "cobalt":      { "oklab": "oklab(0.6902 -0.0338 -0.1453)",  "hex": "#5b9cf6" },
+    "detent":      { "oklab": "oklab(0.7845 -0.1325 -0.0044)",  "hex": "#2dd4bf" }
+  },
+  "logo": { "blue": "#5b9cf6", "light": "#e6edf3", "dark": "#0e1114" },
+  "font": {
+    "display": { "family": "Fraunces", "weights": [500, 600], "axes": "opsz 9..144" },
+    "sans":    { "family": "IBM Plex Sans", "weights": [400, 500, 600] },
+    "mono":    { "family": "JetBrains Mono", "weights": [400, 500] }
+  }
+}
