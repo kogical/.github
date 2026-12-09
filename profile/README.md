@@ -19,7 +19,6 @@ Kogical is where I put experimental, AI-generated projects: Rust libraries, Linu
 |---|---|---|---|
 | **[Colecto](https://github.com/kogical/colecto)** | A quiet, keyboard-friendly email client for IMAP, SMTP and JMAP. Runs on desktop, mobile and the web, with an optional daemon you can host yourself. | Rust, Flutter | beta |
 | **[Fluctus](https://github.com/kogical/fluctus)** | A magnifying dock, a battery widget and real Liquid Glass refraction for KDE Plasma 6.8+. | C++, QML, Rust | active |
-| **[Tradux](https://github.com/kogical/tradux)** | Converts between 89 file formats in pure Rust. Every format sits behind a Cargo feature, and the crate compiles to WebAssembly. | Rust | alpha |
 | **[Charon](https://github.com/kogical/charon)** | Runs Roblox's official web client natively on Linux, without a browser. Unofficial and not affiliated with Roblox. | Rust, wgpu | alpha |
 
 Archived: [Condite](https://github.com/kogical/condite), self-hosted file sharing on S3-compatible storage.
