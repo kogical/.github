@@ -19,6 +19,7 @@ Kogical is where I put experimental, AI-generated projects: Rust libraries, Linu
 |---|---|---|---|
 | **[Charon](https://github.com/kogical/charon)** | Runs Roblox's official web client natively on Linux, without a browser. Unofficial and not affiliated with Roblox. | Rust, wgpu | alpha |
 | **[Fluctus](https://github.com/kogical/fluctus)** | A magnifying dock, a battery widget and real Liquid Glass refraction for KDE Plasma 6.8+. | C++, QML, Rust | active |
+| **[Fluctus Updater](https://github.com/kogical/fluctus/tree/main/updater)** | An update reminder widget for KDE Plasma 6 on Arch Linux. A mascot gets more upset the longer you put off `pacman`, `paru` and `flatpak` updates, and security fixes go to the top of the list. [Read the post](https://natix.dev/blog/fluctus-updater). | C++, QML | active |
 
 ## Before you depend on anything
 
