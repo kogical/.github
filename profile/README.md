@@ -15,7 +15,7 @@ Kogical is where I put experimental, AI-generated projects: Rust libraries, Linu
 
 ## Projects
 
-| | What it does | Built with | State |
+| Project | What it does | Built with | State |
 |---|---|---|---|
 | **[Charon](https://github.com/kogical/charon)** | Runs Roblox's official web client natively on Linux, without a browser. Unofficial and not affiliated with Roblox. | Rust, wgpu | alpha |
 | **[Fluctus Dock](https://github.com/kogical/fluctus/tree/main/dock)** | A task manager for your Plasma panel with macOS-style magnification, bounce, badges, previews and glass backgrounds. Plasma 6.8+. | C++, QML | active |
@@ -24,7 +24,7 @@ Kogical is where I put experimental, AI-generated projects: Rust libraries, Linu
 | **[Fluctus Updater](https://github.com/kogical/fluctus/tree/main/updater)** | An update reminder widget for KDE Plasma 6 on Arch Linux. A mascot gets more upset the longer you put off `pacman`, `paru` and `flatpak` updates, and security fixes go to the top of the list. [Read the post](https://natix.dev/blog/fluctus-updater). | C++, QML | active |
 | **[scintilla](https://github.com/kogical/fluctus/tree/main/crates/scintilla)** | A standalone async Rust crate that finds connected devices and reads their batteries through sysfs, UPower, BlueZ, KDE Connect, NUT, HID and vendor protocols. Powers Fluctus Battery. | Rust | active |
 
-All five live in the [Fluctus](https://github.com/kogical/fluctus) repo.
+Charon has its own repo. The four Fluctus projects and scintilla all live in one repo, [kogical/fluctus](https://github.com/kogical/fluctus).
 
 ## Before you depend on anything
 
