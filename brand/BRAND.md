@@ -12,7 +12,7 @@ Logo colors: blue `#5b9cf6` (same as cobalt), light `#e6edf3`, dark `#0e1114`.
 
 ## Banners
 1280×400, pixel art: a cog-wheeled engine with the logotype on its boiler pulls a cog wagon, a plain car and a boxcar across a trestle. No project names, so they don't need updating when a project is added.
-- `banners/svg/kogical-banner-links.svg`: tagline plus GitHub and natix.dev links. For READMEs and the website.
+- `banners/svg/kogical-banner-links.svg`: tagline plus GitHub and kogical.com links. For READMEs and the website.
 - `banners/svg/kogical-banner-roblox.svg`: tagline, no links or URLs. For Roblox, where off-platform links aren't allowed.
 - `banners/svg/kogical-banner-clean.svg`: train only, no tagline or links.
 - `banners/png/`: raster exports of each at 1280 and 2560 px wide.
